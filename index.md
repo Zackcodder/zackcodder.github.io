@@ -24,12 +24,12 @@ I am proficient in:
 Beyond coding, I have contributed to advancement of inovation in the field of AI research and autonomous vehicle systems, with publications in IEEE Conferences and ASTES Journals.
 
 ## 📂 Projects Worked on
-- 🔹 SmartPay: [GitHub](https://github.com/Zackcodder/smartpay.git)
+- 🔹 Findadmission StudyAbroad: [playstore](https://play.google.com/store/apps/details?id=com.worldview.student&pcampaignid=web_share)
 - 🔹 Intellyjent(EdTech APP): [playstore](https://play.google.com/store/apps/details?id=com.intellyjent.intellyjent&hl=en)
-- 🔹 ExpenseManager: [GitHub](https://github.com/Zackcodder/Expenses_Manager.git)
-- 🔹 UBuy: [GitHub](https://github.com/Zackcodder/Ubuy.git)
-- 🔹 RoducateAir: [GitHub](https://github.com/Zackcodder/roducate_air.git)
-- 🔹 AClass: [GitHub](https://github.com/Zackcodder/A_CLass.git)
+- 🔹 Findadmission Institute: [playstore](https://play.google.com/store/apps/details?id=com.worldview.findadmission.findadmission&pcampaignid=web_share)
+- 🔹 WorldviewPro: [playstore](https://play.google.com/store/apps/details?id=com.worldview.pro&pcampaignid=web_share)
+- 🔹 Prohands: [playstore](https://play.google.com/store/apps/details?id=com.app.theprohands&pcampaignid=web_share)
+- 🔹 Findadmissin Affilaite: [playstore](https://play.google.com/store/apps/details?id=com.app.findadmissionaffiliate&pcampaignid=web_share)
 
 ## 📬 Contact Me
 Want to collaborate on a project? 
