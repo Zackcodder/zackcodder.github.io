@@ -1,10 +1,14 @@
 ---
 layout: default
-title: Udah Paulzack (Senoir Flutter Mobile Dev)
+title: Lead Mobile Developer & Product Owner | Senior Flutter Engineer
 ---
 
 # About Me 🚀
-A lover of innovation and tech, a season Senior Flutter Developer & Mobile Software Engineer with over 5 years of experience building high-performance mobile applications. With a strong background in Mechatronics Engineering. I specialize in developing cross-platform (iOS and Andriod) for fintech solutions, E-commerce application, Custom Application, ride-sharing apps, payment system integration, and process automation tools among others Using modern development techniques and tools in converting designs into user centric and dynamic mobile application.
+I’m a mobile software engineer with 5+ years of experience turning product ideas and designs into Flutter apps for Android and iOS. As Lead Mobile Developer and Product Owner at Worldview International, I lead mobile development and help decide what we build next. Our team has launched more than five products serving over 10,000 users combined.
+
+My work spans education, fintech, e-commerce, ride-sharing, and process automation. I enjoy solving the engineering problems users feel directly, from slow launches to unreliable real-time updates. On one education project, I rebuilt the state management layer and cut app load time from 4.2 seconds to 2.1 seconds. I also mentor developers and use code reviews and automated checks to improve release quality.
+
+My background in Mechatronics Engineering led me to research AI and autonomous vehicle systems, with work published through IEEE ICMEAS and the ASTES Journal.
 
 [Click to download Resume](https://drive.google.com/file/d/1-ItB08siBE7NXX_yWUkC9jOL5Wt3RdDs/view?usp=sharing)
 
@@ -14,12 +18,13 @@ I have a proven track record of:
 - ✅ Reducing load times by 50% through optimization
 - ✅ Leading and mentoring development teams, ensuring high-quality code and project efficiency
 
-I am proficient in:
-- Languages & Frameworks: Flutter, Dart, Firebase, REST APIs
-- State Management: Provider, GetX, Stacked (MVVM)
-- Tools & Platforms: GitHub, Bitbucket, CI/CD, AWS, Google Maps API, VSCode, Android Studio, Swagger, Jira
-- Software Development: Agile, Scrum, TDD, UI/UX Design
-- Skill: Debugging, Problem Solving, revamping, Optimization, Payment integration, Socket.io, Websocket.
+| Area | Tools and experience |
+|---|---|
+| **Mobile development** | Flutter, Dart, Android and iOS, Google Play and App Store releases |
+| **Architecture and state management** | MVVM, Provider, GetX, Stacked |
+| **APIs and integrations** | Firebase, REST APIs, Socket.IO, WebSockets, Google Maps, payment gateways |
+| **Engineering and delivery** | GitHub, Bitbucket, CI/CD, AWS, Swagger, Jira, automated testing, code reviews |
+| **Product and performance** | Product ownership, Agile and Scrum, UI implementation, debugging, app optimization |
 
 Beyond coding, I have contributed to advancement of inovation in the field of AI research and autonomous vehicle systems, with publications in IEEE Conferences and ASTES Journals.
 
@@ -31,8 +36,8 @@ Beyond coding, I have contributed to advancement of inovation in the field of AI
 - 🔹 Prohands: [playstore](https://play.google.com/store/apps/details?id=com.app.theprohands&pcampaignid=web_share)
 - 🔹 Findadmissin Affilaite: [playstore](https://play.google.com/store/apps/details?id=com.app.findadmissionaffiliate&pcampaignid=web_share)
 
-## 📬 Contact Me
-Want to collaborate on a project? 
+## Let’s Connect
+Building a Flutter app or looking for someone to lead mobile development? I’d love to hear what you’re working on.
 
 📧 Email: [paulmiracle2014@gmail.com](mailto:paulmiracle2014@gmail.com)  
 🔗 LinkedIn: [Udah Paulzack](https://www.linkedin.com/in/paul-udah/)
