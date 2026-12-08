@@ -3,8 +3,6 @@ layout: default
 title: Lead Mobile Developer & Product Owner | Senior Flutter Engineer
 ---
 
-![Two mobile app mockups on a dark teal background](./portfolio-banner.png)
-
 # About Me 🚀
 I’m a mobile software engineer with 5+ years of experience turning product ideas and designs into Flutter apps for Android and iOS. As Lead Mobile Developer and Product Owner at Worldview International, I lead mobile development and help decide what we build next. Our team has launched more than five products serving over 10,000 users combined.
 
