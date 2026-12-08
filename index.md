@@ -10,7 +10,7 @@ My work spans education, fintech, e-commerce, ride-sharing, and process automati
 
 My background in Mechatronics Engineering led me to research AI and autonomous vehicle systems, with work published through IEEE ICMEAS and the ASTES Journal.
 
-[Click to download Resume](https://drive.google.com/file/d/1-ItB08siBE7NXX_yWUkC9jOL5Wt3RdDs/view?usp=sharing)
+[Click to download Resume](https://drive.google.com/file/d/1BMzFJTaUjhWLIGa5Re9FFORIXf6TgUN2/view?usp=drive_link)
 
 
 I have a proven track record of:
@@ -23,8 +23,8 @@ I have a proven track record of:
 | **Mobile development** | Flutter, Dart, Android and iOS, Google Play and App Store releases |
 | **Architecture and state management** | MVVM, Provider, GetX, Stacked |
 | **APIs and integrations** | Firebase, REST APIs, Socket.IO, WebSockets, Google Maps, payment gateways |
-| **Engineering and delivery** | GitHub, Bitbucket, CI/CD, AWS, Swagger, Jira, automated testing, code reviews |
-| **Product and performance** | Product ownership, Agile and Scrum, UI implementation, debugging, app optimization |
+| **Engineering and delivery** | GitHub, Bitbucket, CI/CD, AWS, Swagger, Jira, Trello, automated testing, code reviews |
+| **Product and performance** | Product ownership, Agile and Scrum, UI implementation, debugging, Consultation, app optimization |
 
 Beyond coding, I have contributed to advancement of inovation in the field of AI research and autonomous vehicle systems, with publications in IEEE Conferences and ASTES Journals.
 
